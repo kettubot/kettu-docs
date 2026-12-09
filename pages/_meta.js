@@ -5,5 +5,6 @@ export default {
   'privacy-policy': 'Privacy Policy',
   'terms-of-service': 'Terms of Service',
   'command-documentation': 'Command Documentation',
-  'guides': 'Guides'
+  'guides': 'Guides',
+  404: { display: 'hidden', theme: { breadcrumb: false, pagination: false, toc: false } }
 }

@@ -1,0 +1,169 @@
+@font-face {
+  font-family: "Open Sans";
+  src: url("/fonts/open-sans/open-sans-variable-ext.woff2") format("woff2");
+  font-weight: 300 800;
+  font-style: normal;
+  font-display: swap;
+  unicode-range:
+    U+0100-0130, U+0132-0151, U+0154-02BA, U+02BD-02C5, U+02C7-02D9, U+02DB, U+02DD-0303, U+0305-0307, U+0309-0328, U+032A-1FFF, U+2070-20AB, U+20AD-2121, U+2123-2190, U+2192, U+2194-2211, U+2213-2214, U+2216-FEFE, U+FF00-FFFC, U+FFFE-FFFF;
+}
+
+@font-face {
+  font-family: "Open Sans";
+  src: url("/fonts/open-sans/open-sans-variable-latin.woff2") format("woff2");
+  font-weight: 300 800;
+  font-style: normal;
+  font-display: swap;
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Open Sans";
+  src: url("/fonts/open-sans/open-sans-variable-italic-ext.woff2") format("woff2");
+  font-weight: 300 800;
+  font-style: italic;
+  font-display: swap;
+  unicode-range:
+    U+0100-0130, U+0132-0151, U+0154-02BA, U+02BD-02C5, U+02C7-02D9, U+02DB, U+02DD-0303, U+0305-0307, U+0309-0328, U+032A-1FFF, U+2070-20AB, U+20AD-2121, U+2123-2190, U+2192, U+2194-2211, U+2213-2214, U+2216-FEFE, U+FF00-FFFC, U+FFFE-FFFF;
+}
+
+@font-face {
+  font-family: "Open Sans";
+  src: url("/fonts/open-sans/open-sans-variable-italic-latin.woff2") format("woff2");
+  font-weight: 300 800;
+  font-style: italic;
+  font-display: swap;
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: Rubik;
+  src: url("/fonts/rubik/rubik-variable-ext.woff2") format("woff2");
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range:
+    U+0100-0130, U+0132-0151, U+0154-02BA, U+02BD-02C5, U+02C7-02D9, U+02DB, U+02DD-0303, U+0305-0307, U+0309-0328, U+032A-1FFF, U+2070-20AB, U+20AD-2121, U+2123-2190, U+2192, U+2194-2211, U+2213-2214, U+2216-FEFE, U+FF00-FFFC, U+FFFE-FFFF;
+}
+
+@font-face {
+  font-family: Rubik;
+  src: url("/fonts/rubik/rubik-variable-latin.woff2") format("woff2");
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  --kettu-primary-hue: 34;
+  --kettu-primary: hsl(var(--kettu-primary-hue) 100% 50%);
+  --kettu-font: "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --kettu-font-rubik: Rubik, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --kettu-text-dim: rgb(0 0 0 / 52%);
+}
+
+.dark {
+  --kettu-text-dim: rgb(255 255 255 / 52%);
+}
+
+html body {
+  font-family: var(--kettu-font);
+  letter-spacing: 0.01em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.nextra-content :is(h1, h2, h3, h4, h5, h6) {
+  font-family: var(--kettu-font-rubik);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.kettu-logo {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  font-family: var(--kettu-font-rubik);
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  user-select: none;
+}
+
+.kettu-logo a {
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.kettu-logo .kettu-logo-site {
+  color: var(--kettu-primary);
+  filter: drop-shadow(0 0 6px hsl(var(--kettu-primary-hue) 100% 50% / 60%));
+  transition: filter 0.2s ease;
+}
+
+.kettu-logo .kettu-logo-site:hover {
+  filter: drop-shadow(0 0 10px hsl(var(--kettu-primary-hue) 100% 50% / 75%));
+}
+
+.kettu-logo .kettu-logo-docs {
+  color: var(--kettu-text-dim);
+  font-size: 1.25rem;
+  font-weight: 500;
+  transition: color 0.1s;
+}
+
+.kettu-logo .kettu-logo-docs:hover {
+  color: inherit;
+}
+
+html[class] footer[class] {
+  background-color: rgb(var(--nextra-bg));
+}
+
+.kettu-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  width: 100%;
+  font-size: 0.875rem;
+}
+
+.kettu-footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  font-weight: 700;
+}
+
+.kettu-footer a {
+  text-decoration: none;
+  transition: color 0.1s;
+}
+
+.kettu-footer a:hover {
+  color: var(--kettu-primary);
+}
+
+.kettu-not-found {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  padding-block: 4rem;
+  text-align: center;
+}
+
+.kettu-not-found img {
+  margin-block: 1.5rem;
+  border-radius: 12px;
+}
+
+.nextra-content .kettu-not-found h1 {
+  margin-top: 0;
+}
