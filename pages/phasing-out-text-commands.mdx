@@ -1,0 +1,27 @@
+# Phasing out Text Commands
+
+From [date], due to changes for verified bots on Discord, **Kettu will no longer support prefix-based text commands**.
+
+This means that you will no longer be able to run Kettu’s commands by sending messages starting with `k!` (or your configured prefix). The main way to use Kettu will be via Discord’s slash commands, which are accessed by typing `/`. Alternatively, you will still be able to mention @Kettu at the beginning of a message instead of using a prefix, for example `@Kettu hug @friend`.
+
+Due to this change, we have accelerated rolling out an early preview of Kettu’s new Custom Responses feature. While the full feature set is still in development, this early version **allows servers to replicate the old text command behaviour** by creating custom message triggers that invoke Kettu commands. To make this easy, we have added a `/migrate` command that guides you through the process, or it can also be done via your [server dashboard](https://kettu.cc/dash).
+
+## Why is this happening?
+
+Discord bots are not allowed to read the content of messages by default. Instead, bots need to request access from Discord and justify why they need to read messages.
+
+Recently, Discord (without any formal communication about why) has classed text/prefix commands as an invalid use case of reading message contents. This means that even though Kettu has other valid use cases (such as leveling, purge, and our WIP custom responses) we will be automatically denied access if we are providing text/prefix commands.
+
+This means that to continue supporting those other features, we have no other option besides removing support for text/prefix commands before our next verification in early January.
+
+## What will change on [date]?
+
+Kettu will stop responding to commands via messages that begin with a command prefix.
+
+Kettu will continue responding to commands via messages that mention @Kettu as normal.
+
+If you have configured custom responses, these should continue working as normal.
+
+## I have more questions.
+
+If you are still unsure about anything or have further questions, please ask in our [support server](https://discord.gg/4Bavumy)! We are more than happy to help with anything you need.
