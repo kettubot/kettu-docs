@@ -68,7 +68,7 @@ function Footer() {
       <span suppressHydrationWarning>{`© ${new Date().getFullYear()} Kettu`}</span>
       <nav aria-label='Footer'>
         <a href='/'>Home</a>
-         <a href='https://discordapp.com/invite/4Bavumy' target='_blank' rel='noreferrer'>
+         <a href='https://discord.gg/4Bavumy' target='_blank' rel='noreferrer'>
           Support
         </a>
         <NextLink href='/privacy-policy'>Privacy</NextLink>
@@ -91,7 +91,7 @@ export default {
   // (also default to dark like the main site)
   nextThemes: { storageKey: 'docs-theme', defaultTheme: 'dark' },
 
-  chat: { link: 'https://discordapp.com/invite/4Bavumy' },
+  chat: { link: 'https://discord.gg/4Bavumy' },
   footer: { content: Footer },
   feedback: { content: null },
   editLink: { component: null },
