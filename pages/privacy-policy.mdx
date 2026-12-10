@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated & effective: April 2, 2024.
+Last updated & effective: December 12, 2026.
 
 Find previous revisions [here](https://github.com/kettubot/kettu-docs/commits/master/pages/privacy-policy.mdx) and older revisions [here](https://github.com/kettubot/kettu-docs/commits/master/Privacy%20Policy.md).
 
@@ -30,9 +30,9 @@ Guild case data includes:
   - Log message & context message locations
   - Other general information such as timestamp, number of strikes, etc
 
-You can delete all guild case data within the `k!settings` command.
+You can delete all guild case data within the `/settings` command.
 
-You can delete all guild data, including guild case data, within the `k!settings` command.
+You can delete all guild data, including guild case data, within the `/settings` command.
 
 ### Guild Configurations
 
@@ -40,7 +40,7 @@ Guild configuration data is essential for Kettu.
 
 All data within guild configurations is directly provided by you.
 
-You can delete all guild data, including guild configuration data, within the `k!settings` command.
+You can delete all guild data, including guild configuration data, within the `/settings` command.
 
 ### Guild Members
 
@@ -52,11 +52,11 @@ Guild member data includes:
   - Collected "xp" for leveling and role IDs
 
 You can delete all guild member data by following these steps:
-  - Disable the leveling feature and delete all leaderboard data within the `k!settings` command.
+  - Disable the leveling feature and delete all leaderboard data within the `/settings` command.
   - Disable the boost messages feature in your guild dashboard under "Boost Messages".
-  - If it option is shown, use the "Delete Audit" button to clear all remaining data.
+  - If the option is shown, use the "Delete Data" button to clear all remaining data.
 
-You can delete all guild data, including guild member data, within the `k!settings` command.
+You can delete all guild data, including guild member data, within the `/settings` command.
 
 ### Users
 
@@ -73,12 +73,20 @@ User data also includes, when provided directly by you:
   - Kettu settings (social & animal command preferences, vote reminders, leveling, etc)
 
 User data also includes, when automatically collected by us:
-  - Temporary storage of your Discord user information when you use our website
+  - Your Discord account information and login tokens when you sign in to our website, so that we can keep you signed in and show which servers you can manage
   - Social statistics to keep count of how many social commands you have given and received (but not from which users), which is enabled by default
 
-The "social statistics" feature can be disabled with the `k!stoptracking` command.
+The "social statistics" feature can be disabled with the `/stoptracking` command.
 
-You can delete all of your user data with the `k!delete` command. This data will be collected again where needed if you continue to use Kettu.
+You can delete all of your user data with the `/delete` command. This data will be collected again where needed if you continue to use Kettu.
+
+### Security & Sign-in Data
+
+When you use our website or API, we record your IP address, approximate location (such as country and network provider) and browser information. We use this to keep your account secure, for example to show you where you are signed in and to detect unusual sign-ins. This data is kept for a short period of time, and longer for staff accounts.
+
+Our website only uses cookies that are needed to sign you in and keep you signed in. We do not use cookies for advertising or tracking.
+
+You can delete this data with the `/delete` command.
 
 ### Donations
 
@@ -86,26 +94,32 @@ Donation data is always collected if you make a donation. We only store the esse
 
 ### Non-essential Analytics
 
-We collect information about the ways users interact with our services. This data includes usage of Kettu and traffic to our web servers, and it is always anonymised. We only use this data to inform our future development of Kettu.
+We collect information about the ways users interact with our services. This data includes usage of Kettu and traffic to our web servers. It is stored in aggregate and is not linked to individual users, although we may keep usage statistics for each server. We only use this data to inform our future development of Kettu.
 
-You can use the `k!stoptracking` command to toggle whether or not we collect non-essential analytic data based on your interactions in the future. This also includes the "social statistics" feature, mentioned above.
+You can use the `/stoptracking` command to toggle whether or not your interactions are included in non-essential analytics in the future. This also includes the "social statistics" feature, mentioned above.
 
-Since non-essential analytics are anonymised, we cannot retroactively delete data that came from your interactions with Kettu when you use the `k!delete` command.
+Since non-essential analytics are not linked to individual users, we cannot retroactively delete data that came from your interactions with Kettu when you use the `/delete` command.
 
 ### Monitoring
 
-We use automated monitoring to ensure our services are used legitimately. Monitoring data is collected for a short period of time and includes command usage & API traffic. This data is essential for us to continue operating safely.
+We use automated monitoring to ensure our services are used legitimately and to fix problems. Monitoring data includes command usage, API traffic, logs and error reports, which may include the content of a message that caused an error. Monitoring data is collected regardless of the `/stoptracking` setting and is kept for a short period of time. This data is essential for us to continue operating safely.
 
 ## Storage of data
 
 Data is stored in Kettu's network with appropriate security measures in place, and is never exposed to the public. We will take effort to remain transparent and notify you as soon as possible if we believe any breach of data has occurred.
 
+We keep encrypted backups of our data. Data you delete may remain in these backups.
+
 ## Usage of data
 
 We store data for the sole purpose of providing functionality in our services, within Discord or through our web services & API.
 
-Under no circumstances is any user data shared with third parties.
+We never sell your data. We rely on a small number of service providers to operate Kettu, who only process data as needed to provide their services to us:
+  - Discord, which Kettu runs on, and which we also use for internal alerts and error reports
+  - Cloudflare, which handles traffic to our website and API
+  - DigitalOcean, which stores our encrypted backups
+  - Stripe, which processes donations
 
 ## Other concerns
 
-If you have further questions or concerns regarding Kettu's collection, storage and usage of data, or for any other inquiries, please [join our support server](https://discordapp.com/invite/4Bavumy) or email us at `support@kettu.cc`.
+If you have further questions or concerns regarding Kettu's collection, storage and usage of data, or for any other inquiries, please [join our support server](https://discord.gg/4Bavumy) or email us at `support@kettu.cc`.
