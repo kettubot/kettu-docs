@@ -1,0 +1,30 @@
+# Custom Responses Guide
+
+Custom Responses are Kettu's implementation of a custom commands system.
+
+Due to changes from Discord, Kettu is required to [phase out text commands](/phasing-out-text-commands), so we are rolling out an early preview of the custom responses feature that provides enough functionality to act as a replacement for server owners. The full feature set for custom responses is still in development and will be available via our [Beta Testing](/kettu-beta-testing) soon.
+
+## Custom Response Triggers
+
+A custom response trigger is how any custom response begins. Currently, the only type of trigger available is a Message Trigger, but in the future this will extend to cover many different types of events that happen in your server.
+
+Triggers can be enabled and disabled at any time and are configured with various different options depending on the type of trigger. If one is triggered and all of the options pass, the trigger will then run one of the following:
+
+- An inbuilt Kettu command (currently the only supported option)
+- A custom response (coming soon)
+
+### Message Trigger
+
+A message trigger listens for any message sent in your server.
+
+The **mode** controls how the message is matched. Currently the only mode is "starts with", which matches any messages that starts with any of the given patterns. If you set a pattern like "+hug", this closely resembles how text commands work. You can choose whether these patterns are case sensitive or not.
+
+You can also choose to either restrict the message trigger to a particular set of channels, or exclude it from a set of channels, or by default it will work in any channel.
+
+Note that once a message trigger runs an inbuilt Kettu command, all of that command's configuration, permissions, and restrictions still apply as usual.
+
+## Custom Response Flow
+
+Full custom response flows are still in development. This documentation will be updated once they are available for beta testing.
+
+If you still have questions or need help, please ask in our [support server](https://discord.gg/4Bavumy)!
