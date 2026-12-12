@@ -1,27 +1,22 @@
+import { Callout } from 'nextra/components'
+
 # Custom Responses Guide
 
-Custom Responses are Kettu's implementation of a custom commands system.
+Kettu's Custom Responses system is a set of features that allows you to automate Kettu to take actions, send messages, invoke commands, and more.
 
-Due to changes from Discord, Kettu is required to [phase out text commands](/phasing-out-text-commands), so we are rolling out an early preview of the custom responses feature that provides enough functionality to act as a replacement for server owners. The full feature set for custom responses is still in development and will be available via our [Beta Testing](/kettu-beta-testing) soon.
+<Callout type="warning">
+  Custom Responses is still in development. The only feature currently released is **Custom Commands**, which is released as an early preview to replace prefix-based text commands. Kettu is required to phase out prefix-based text commands due to Discord changes, which you can [learn more about here](/phasing-out-text-commands).
+</Callout>
 
-## Custom Response Triggers
+## Custom Commands
 
-A custom response trigger is how any custom response begins. Currently, the only type of trigger available is a Message Trigger, but in the future this will extend to cover many different types of events that happen in your server.
+Custom Commands respond to command-style messages (like `+hug` or `=ping`). Currently they are can be used to run inbuilt Kettu commands, but in the future, they will link to more complex and customisable custom response flows. 
 
-Triggers can be enabled and disabled at any time and are configured with various different options depending on the type of trigger. If one is triggered and all of the options pass, the trigger will then run one of the following:
+You can set a number of different patterns for a custom command. This is useful if you want multiple different phrases to work for the same command, for example both `+hug` and `+cuddle`.
 
-- An inbuilt Kettu command (currently the only supported option)
-- A custom response (coming soon)
+You can also choose to either restrict a custom command to a particular set of channels, or exclude it from a set of channels, or by default it will work in any channel.
 
-### Message Trigger
-
-A message trigger listens for any message sent in your server.
-
-The **mode** controls how the message is matched. Currently the only mode is "starts with", which matches any messages that starts with any of the given patterns. If you set a pattern like "+hug", this closely resembles how text commands work. You can choose whether these patterns are case sensitive or not.
-
-You can also choose to either restrict the message trigger to a particular set of channels, or exclude it from a set of channels, or by default it will work in any channel.
-
-Note that once a message trigger runs an inbuilt Kettu command, all of that command's configuration, permissions, and restrictions still apply as usual.
+Note that once a custom command runs an inbuilt Kettu command, all of that command's configuration, permissions, and restrictions still apply as usual.
 
 ## Custom Response Flow
 
